@@ -1,29 +1,54 @@
-# Hi, I'm Mohammed Fahchouch
+# Mohammed Fahchouch
 
-[![Animated GitHub profile card for Mohammed Fahchouch](https://www.gitskins.com/api/section/hero?username=fahchouchsm&theme=github-dark&style=aura)](https://fahchouch-mohammed.work)
+**Software engineering student at EHEIM Oujda** working on backend systems, developer tools, and full-stack applications. Seeking a 4–6 month PFE internship from February 2027.
 
-**5th-year Software Engineering Student** at **EHEIM Oujda** — building modular backend engines, microservices platforms, cross-platform desktop apps, and applied AI tools.
+[Visit my portfolio](https://fahchouch-mohammed.work) · [LinkedIn](https://www.linkedin.com/in/fahchchouch-mohammed) · [Email](mailto:fahchouchmd@gmail.com)
 
-> **Currently seeking a 4–6 month PFE graduation internship (Jan/Feb 2027 · Mobile across Morocco)**
+<a href="https://fahchouch-mohammed.work"><img width="100%" src="assets/portfolio-home.png" alt="Homepage of Mohammed Fahchouch's portfolio, with links to projects, experience, and his résumé"></a>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-fahchouch--mohammed.work-111827?style=for-the-badge&logo=vercel&logoColor=a3e635)](https://fahchouch-mohammed.work)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mohammed%20Fahchouch-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fahchchouch-mohammed)
-[![Email](https://img.shields.io/badge/Email-fahchouchmd%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:fahchouchmd@gmail.com)
+## Selected work
 
----
+### BetterGit
 
-### Featured Projects
+One Git tooling suite with a Java engine for repository operations and a desktop workspace for exploring history.
 
-<p><a href="https://github.com/fahchouchsm/betterGit-core"><img width="100%" src="assets/betterGit-core.svg" alt="betterGit-core — Java Git engine with fine-grained staging and commit graph workflows"></a></p>
-<p><a href="https://github.com/fahchouchsm/betterGit-desktop"><img width="100%" src="assets/betterGit-desktop.svg" alt="betterGit-desktop — Tauri and React desktop client for visualizing Git history"></a></p>
-<p><a href="https://github.com/fahchouchsm/Java2Diagram"><img width="100%" src="assets/Java2Diagram.svg" alt="Java2Diagram — CLI that generates PlantUML architecture diagrams from Java source"></a></p>
-<p><a href="https://github.com/fahchouchsm/auth-gateway-springboot"><img width="100%" src="assets/auth-gateway-springboot.svg" alt="auth-gateway-springboot — Spring Boot API gateway and JWT authentication service"></a></p>
-<p><a href="https://github.com/fahchouchsm/CasaChores"><img width="100%" src="assets/CasaChores.svg" alt="CasaChores — TypeScript marketplace for finding and booking local home services"></a></p>
-<p><a href="https://github.com/fahchouchsm/Portfolio"><img width="100%" src="assets/Portfolio.svg" alt="Portfolio — Software engineering portfolio built with React, TypeScript, and Vite"></a></p>
+<img width="100%" src="assets/bettergit-workbench.svg" alt="BetterGit Core stages and commits changes alongside the Desktop client's interactive commit graph">
 
-### Core Stack
+- [**Core**](https://github.com/fahchouchsm/betterGit-core) · Java 21, JGit, Picocli. Inspect repositories, stage selected changes, and draft commit messages from staged diffs.
+- [**Desktop**](https://github.com/fahchouchsm/betterGit-desktop) · Tauri, React, TypeScript. Browse branches and commits visually and stage changes by drag and drop.
 
-- **Backend & Systems:** Java 21, Spring Boot, Python, Node.js, C# / .NET, REST & Microservices
-- **Frontend & Desktop:** TypeScript, React, Next.js, Vite, Tailwind CSS, Tauri 2
-- **Data, DevOps & Quality:** PostgreSQL, MySQL, Docker, CI/CD, JUnit 5, Playwright, SonarQube
-- **Applied AI & Tooling:** Multi-provider LLM integrations (OpenAI, Anthropic, Gemini), AST analysis (`JavaParser`)
+### [Java2Diagram](https://github.com/fahchouchsm/Java2Diagram)
+
+A CLI that reads Java source with JavaParser and turns classes and their relationships into PlantUML diagrams. Export to SVG, PNG, or PlantUML.
+
+```bash
+java2diagram src/main/java -f svg -o diagram.svg
+```
+
+<details>
+<summary>View a generated UML diagram for a Blackjack project</summary>
+<br>
+<img width="620" src="assets/java2diagram-blackjack.png" alt="Generated UML diagram of the Blackjack project's game controller, player, dealer, and card model">
+</details>
+
+### [Auth Gateway](https://github.com/fahchouchsm/auth-gateway-springboot)
+
+A Spring Boot gateway that validates JWTs, checks access, and routes requests to microservices by URL prefix.
+
+```mermaid
+flowchart LR
+    Client["API client"] -->|Request with JWT| Gateway["Gateway · Validate token and check access"]
+    Gateway -->|Route by URL prefix| Service["Internal service"]
+```
+
+### [CasaChores](https://github.com/fahchouchsm/CasaChores)
+
+A TypeScript marketplace for home services. Search by city and category, compare local providers, and request a booking.
+
+<a href="https://github.com/fahchouchsm/CasaChores"><img width="100%" src="assets/casachores-search.png" alt="CasaChores service search with city and category filters and provider results"></a>
+
+## Core stack
+
+- **Backend:** Java 21, Spring Boot, C# / .NET, Node.js, Python
+- **Frontend & desktop:** TypeScript, React, Next.js, Tauri
+- **Data & tooling:** PostgreSQL, MySQL, Docker, CI/CD, Playwright, SonarQube
