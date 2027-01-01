@@ -6,11 +6,14 @@ I build backend services, developer tools, and web and mobile apps. I'm a fifth-
 
 <a href="https://fahchouch-mohammed.work"><img width="100%" src="assets/portfolio-home.png" alt="Homepage of Mohammed Fahchouch's portfolio, with links to projects, experience, and his résumé"></a>
 
-## Smart City · Four services behind one gateway
+## Smart City
 
-[**AuthGateway**](https://github.com/fahchouchsm/auth-gateway-springboot) is the Spring Boot entry point for my Smart City project. It validates the JWT, selects a service by URL prefix, and forwards the user's ID and role. Docker Compose connects the platform's 11 containers.
+I built [AuthGateway](https://github.com/fahchouchsm/auth-gateway-springboot) in Spring Boot to handle authentication for four city services. It checks the JWT and forwards the user's ID and role to the service matching the request path. Docker Compose connects the platform's 11 containers.
 
-<a href="https://github.com/fahchouchsm/auth-gateway-springboot/blob/main/src/main/resources/microservices.json"><img width="100%" src="assets/smart-city.svg" alt="AuthGateway routes /api/city/ to FixMyCity, /api/event/ to EventsHandler, /api/busway/ to BusWay, and /api/jobs/ to JobFinder."></a>
+<picture>
+  <source media="(max-width: 700px)" srcset="assets/smart-city-compact.svg">
+  <img width="100%" src="assets/smart-city.svg" alt="AuthGateway routes /api/city/ to FixMyCity, /api/event/ to EventsHandler, /api/busway/ to BusWay, and /api/jobs/ to JobFinder.">
+</picture>
 
 | Service | What it handles | Technology |
 | --- | --- | --- |
@@ -25,9 +28,12 @@ I build backend services, developer tools, and web and mobile apps. I'm a fifth-
 
 ### BetterGit
 
-BetterGit pairs a Java engine with a desktop client. I built both during my internship at CHU Mohammed VI in Oujda.
+During my internship at CHU Mohammed VI in Oujda, I built a Git engine and a desktop client. The history view below uses three [commits from BetterGit Desktop](https://github.com/fahchouchsm/betterGit-desktop/commits/f1cb267) to show how selecting a commit reveals its changes.
 
-<img width="100%" src="assets/bettergit-workbench.svg" alt="BetterGit Core stages and commits changes alongside the Desktop client's interactive commit graph">
+<picture>
+  <source media="(max-width: 700px)" srcset="assets/bettergit-compact.svg">
+  <img width="100%" src="assets/bettergit-workbench.svg" alt="BetterGit Desktop history showing patch excerpts from commits f1cb267, 7dd9bf3, and 739b77e.">
+</picture>
 
 - [**Core**](https://github.com/fahchouchsm/betterGit-core) · Java 21, JGit, Picocli. Inspect repositories, stage selected changes, and draft commit messages from staged diffs.
 - [**Desktop**](https://github.com/fahchouchsm/betterGit-desktop) · Tauri, React, TypeScript. Browse branches and commits visually and stage changes by drag and drop.
