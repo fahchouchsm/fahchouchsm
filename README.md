@@ -14,17 +14,12 @@
 
 ### Featured Projects
 
-[![betterGit-core — Java Git engine with fine-grained staging and commit graph workflows](assets/betterGit-core.svg)](https://github.com/fahchouchsm/betterGit-core)
-
-[![betterGit-desktop — Tauri and React desktop client for visualizing Git history](assets/betterGit-desktop.svg)](https://github.com/fahchouchsm/betterGit-desktop)
-
-[![Java2Diagram — CLI that generates PlantUML architecture diagrams from Java source](assets/Java2Diagram.svg)](https://github.com/fahchouchsm/Java2Diagram)
-
-[![auth-gateway-springboot — Spring Boot API gateway and JWT authentication service](assets/auth-gateway-springboot.svg)](https://github.com/fahchouchsm/auth-gateway-springboot)
-
-[![CasaChores — TypeScript marketplace for finding and booking local home services](assets/CasaChores.svg)](https://github.com/fahchouchsm/CasaChores)
-
-[![Portfolio — Software engineering portfolio built with React, TypeScript, and Vite](assets/Portfolio.svg)](https://github.com/fahchouchsm/Portfolio)
+<p><a href="https://github.com/fahchouchsm/betterGit-core"><img width="100%" src="assets/betterGit-core.svg" alt="betterGit-core — Java Git engine with fine-grained staging and commit graph workflows"></a></p>
+<p><a href="https://github.com/fahchouchsm/betterGit-desktop"><img width="100%" src="assets/betterGit-desktop.svg" alt="betterGit-desktop — Tauri and React desktop client for visualizing Git history"></a></p>
+<p><a href="https://github.com/fahchouchsm/Java2Diagram"><img width="100%" src="assets/Java2Diagram.svg" alt="Java2Diagram — CLI that generates PlantUML architecture diagrams from Java source"></a></p>
+<p><a href="https://github.com/fahchouchsm/auth-gateway-springboot"><img width="100%" src="assets/auth-gateway-springboot.svg" alt="auth-gateway-springboot — Spring Boot API gateway and JWT authentication service"></a></p>
+<p><a href="https://github.com/fahchouchsm/CasaChores"><img width="100%" src="assets/CasaChores.svg" alt="CasaChores — TypeScript marketplace for finding and booking local home services"></a></p>
+<p><a href="https://github.com/fahchouchsm/Portfolio"><img width="100%" src="assets/Portfolio.svg" alt="Portfolio — Software engineering portfolio built with React, TypeScript, and Vite"></a></p>
 
 ### Core Stack
 

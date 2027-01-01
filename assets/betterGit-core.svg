@@ -1,31 +1,121 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="160" viewBox="0 0 480 160" role="img" aria-labelledby="title desc" color="#eceff4">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="190" viewBox="0 0 900 190" role="img" aria-labelledby="title description">
   <title id="title">betterGit-core</title>
-  <desc id="desc">Modular Git engine and CLI with AI commit documentation. Built with Java 21 / JGit / Picocli.</desc>
+  <desc id="description">Stage individual changes, inspect the commit graph, and document commits. Built with Java 21  /  JGit  /  Picocli.</desc>
   <style>
-    svg { --accent: #79e9c2; --panel: #1a202a; --edge: #4b5970; }
-    @media (prefers-reduced-motion: reduce) { .motion { display: none; } }
+    svg {
+      --accent: #77ead0;
+      --muted: #a8b8cf;
+      --ink: #eaf1fc;
+      --line: #394c65;
+      --panel: #121e30;
+    }
+    .ui { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+    .mono { font-family: "Cascadia Mono", Consolas, "Liberation Mono", monospace; }
   </style>
-  <rect x="1" y="1" width="478" height="158" rx="15" fill="#10141c" stroke="#334056" stroke-width="2"/>
-  <rect x="322" y="17" width="143" height="126" rx="10" fill="var(--panel)"/>
-  <g font-family="system-ui, 'Segoe UI', sans-serif">
-    <text x="21" y="30" fill="var(--accent)" font-size="10" font-weight="700" letter-spacing="1.5">GIT ENGINE</text>
-    <text x="20" y="61" fill="currentColor" font-size="26" font-weight="700">betterGit-core</text>
-    <text x="21" y="86" fill="#c0cadd" font-size="14">Modular Git engine and CLI</text>
-    <text x="21" y="105" fill="#c0cadd" font-size="14">with AI commit documentation.</text>
-    <text x="21" y="135" fill="var(--accent)" font-size="12" font-weight="600">Java 21 / JGit / Picocli</text>
+  <defs>
+    <linearGradient id="card-bg" x2="100%" y2="100%">
+      <stop stop-color="#142238"/>
+      <stop offset="1" stop-color="#0e1726"/>
+    </linearGradient>
+    <linearGradient id="card-edge" x2="100%" y2="100%">
+      <stop stop-color="#77ead0" stop-opacity=".65"/>
+      <stop offset=".6" stop-color="#344760"/>
+      <stop offset="1" stop-color="#2b394f"/>
+    </linearGradient>
+    <radialGradient id="card-light">
+      <stop stop-color="#77ead0" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#77ead0" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="card-bounds"><rect x="1" y="1" width="898" height="188" rx="18"/></clipPath>
+  </defs>
+  <rect x="1" y="1" width="898" height="188" rx="18" fill="url(#card-bg)"/>
+  <ellipse cx="788" cy="67" rx="315" ry="162" fill="url(#card-light)" clip-path="url(#card-bounds)"/>
+  <rect x="1" y="1" width="898" height="188" rx="18" fill="none" stroke="url(#card-edge)" stroke-width="1.5"/>
+  <g class="ui">
+    <rect x="29" y="26" width="14" height="3" rx="1.5" fill="#77ead0"/>
+    <text x="52" y="33" font-size="13" font-weight="700" letter-spacing="1.3" fill="#77ead0">VERSION CONTROL</text>
+    <text x="28" y="79" font-size="36" font-weight="750" letter-spacing="-.75" fill="var(--ink)">betterGit-core</text>
+    <text x="30" y="109" font-size="17.5" fill="var(--muted)">Stage individual changes, inspect the</text>
+    <text x="30" y="132" font-size="17.5" fill="var(--muted)">commit graph, and document commits.</text>
+    <text x="30" y="163" font-size="14" font-weight="600" fill="#77ead0">Java 21  /  JGit  /  Picocli</text>
   </g>
-  <g aria-hidden="true">
-    <g fill="none" stroke="var(--edge)" stroke-width="2">
-      <path d="M345 72h104M370 72c13 0 14 23 27 23s14-23 27-23"/>
-      <path d="M397 95h28" stroke-dasharray="3 4"/>
+  <g transform="translate(422 18)" aria-hidden="true">
+    <g aria-hidden="true">
+  <style>
+    .bgc-diff, .bgc-draft { opacity: 0; }
+    @media (prefers-reduced-motion: no-preference) {
+      .bgc-diff { animation: bgc-show-diff 7.5s cubic-bezier(.25,.7,.25,1) infinite; }
+      .bgc-draft { animation: bgc-show-draft 7.5s cubic-bezier(.25,.7,.25,1) infinite; }
+      .bgc-commit { animation: bgc-show-commit 7.5s cubic-bezier(.25,.7,.25,1) infinite; }
+      .bgc-stage { animation: bgc-stage-move 7.5s cubic-bezier(.3,.8,.25,1) infinite; }
+    }
+    @keyframes bgc-show-diff {
+      0%, 25%, 100% { opacity: 1; transform: translateY(0); }
+      32%, 93% { opacity: 0; transform: translateY(-4px); }
+    }
+    @keyframes bgc-show-draft {
+      0%, 26% { opacity: 0; transform: translateY(5px); }
+      33%, 56% { opacity: 1; transform: translateY(0); }
+      63%, 100% { opacity: 0; transform: translateY(-4px); }
+    }
+    @keyframes bgc-show-commit {
+      0%, 57% { opacity: 0; transform: translateY(5px); }
+      64%, 92% { opacity: 1; transform: translateY(0); }
+      99%, 100% { opacity: 0; transform: translateY(-4px); }
+    }
+    @keyframes bgc-stage-move {
+      0%, 25%, 100% { transform: translateX(-300px); }
+      33%, 56% { transform: translateX(-150px); }
+      64%, 92% { transform: translateX(0); }
+    }
+  </style>
+
+  <rect x=".5" y=".5" width="457" height="153" rx="12" fill="var(--panel)" stroke="var(--line)"/>
+  <path d="M1 30.5h456m-456 90h456" stroke="var(--line)"/>
+  <g fill="var(--muted)" opacity=".8">
+    <circle cx="14" cy="15" r="2"/><circle cx="22" cy="15" r="2"/><circle cx="30" cy="15" r="2"/>
+  </g>
+  <text class="mono" x="44" y="19" fill="var(--ink)" font-size="11" font-weight="600">betterGit / cli</text>
+  <path d="M373 15h10m-6-4v8" fill="none" stroke="var(--accent)" stroke-width="1.4" stroke-linecap="round"/>
+  <text class="mono" x="391" y="19" fill="var(--accent)" font-size="10.5">main</text>
+
+  <g class="mono" font-size="10.5">
+    <g class="bgc-diff">
+      <text x="13" y="49" fill="var(--accent)">01 / STAGED DIFF</text>
+      <text x="160" y="49" fill="var(--muted)">src/CommitDraft.java</text>
+      <rect x="12" y="57" width="433" height="23" rx="4" fill="#fda4af" opacity=".1"/>
+      <text x="21" y="72" fill="#fda4af">−</text>
+      <text x="39" y="72" fill="var(--ink)">return draftFromSummary(message);</text>
+      <rect x="12" y="84" width="433" height="23" rx="4" fill="var(--accent)" opacity=".13"/>
+      <text x="21" y="99" fill="var(--accent)">+</text>
+      <text x="39" y="99" fill="var(--ink)">return draftFromStagedDiff(changes);</text>
     </g>
-    <g fill="var(--panel)" stroke="var(--accent)" stroke-width="2">
-      <circle cx="345" cy="72" r="4"/><circle cx="371" cy="72" r="4"/>
-      <circle cx="397" cy="95" r="4"/><circle cx="424" cy="72" r="4"/>
-      <circle cx="449" cy="72" r="4"/>
+    <g class="bgc-draft">
+      <text x="13" y="49" fill="var(--accent)">02 / AI COMMIT DRAFT</text>
+      <text x="322" y="49" fill="var(--muted)">1 staged file</text>
+      <rect x="12" y="57" width="433" height="51" rx="5" fill="var(--ink)" opacity=".05"/>
+      <path d="M13 62v41" stroke="var(--accent)" stroke-width="2"/>
+      <text x="24" y="75" fill="var(--ink)" font-size="12" font-weight="600">feat: draft commits from staged diffs</text>
+      <text x="24" y="95" fill="var(--muted)">Use the staged changes to document the commit.</text>
     </g>
-    <circle class="motion" fill="var(--accent)" r="3">
-      <animateMotion dur="4s" repeatCount="indefinite" path="M345 72H370C383 72 384 95 397 95S411 72 424 72H449"/>
-    </circle>
+    <g class="bgc-commit">
+      <text x="13" y="49" fill="var(--accent)">03 / COMMIT CREATED</text>
+      <text x="345" y="49" fill="var(--muted)">HEAD → main</text>
+      <rect x="12" y="57" width="433" height="51" rx="5" fill="var(--accent)" opacity=".12"/>
+      <circle cx="32" cy="82" r="11" fill="none" stroke="var(--accent)" stroke-width="1.2"/>
+      <path d="m27.5 82 3 3 6-6" fill="none" stroke="var(--accent)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="52" y="78" fill="var(--ink)" font-size="12" font-weight="600">feat: draft commits from staged diffs</text>
+      <text x="52" y="96" fill="var(--muted)">8f3c2b1  ·  1 file changed</text>
+    </g>
+  </g>
+
+  <g class="ui" font-size="10" font-weight="600">
+    <path d="M154 127v15m150-15v15" stroke="var(--line)"/>
+    <rect class="bgc-stage" x="312" y="124" width="133" height="24" rx="6" fill="var(--accent)" opacity=".2"/>
+    <text x="78.5" y="139.5" fill="var(--ink)" text-anchor="middle">STAGE</text>
+    <text x="228.5" y="139.5" fill="var(--ink)" text-anchor="middle">DRAFT</text>
+    <text x="378.5" y="139.5" fill="var(--ink)" text-anchor="middle">COMMIT</text>
+  </g>
+</g>
   </g>
 </svg>

@@ -1,29 +1,106 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="160" viewBox="0 0 480 160" role="img" aria-labelledby="title desc" color="#eceff4">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="190" viewBox="0 0 900 190" role="img" aria-labelledby="title description">
   <title id="title">Java2Diagram</title>
-  <desc id="desc">Turn Java source into exportable architecture diagrams. Built with Java / JavaParser / PlantUML.</desc>
+  <desc id="description">Turn Java source trees into exportable architecture diagrams. Built with Java  /  JavaParser  /  PlantUML.</desc>
   <style>
-    svg { --accent: #ffc792; --panel: #1a202a; --edge: #4b5970; }
-    @media (prefers-reduced-motion: reduce) { .motion { display: none; } }
+    svg {
+      --accent: #ffc28c;
+      --muted: #a8b8cf;
+      --ink: #eaf1fc;
+      --line: #394c65;
+      --panel: #121e30;
+    }
+    .ui { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+    .mono { font-family: "Cascadia Mono", Consolas, "Liberation Mono", monospace; }
   </style>
-  <rect x="1" y="1" width="478" height="158" rx="15" fill="#10141c" stroke="#334056" stroke-width="2"/>
-  <rect x="322" y="17" width="143" height="126" rx="10" fill="var(--panel)"/>
-  <g font-family="system-ui, 'Segoe UI', sans-serif">
-    <text x="21" y="30" fill="var(--accent)" font-size="10" font-weight="700" letter-spacing="1.5">STATIC ANALYSIS</text>
-    <text x="20" y="61" fill="currentColor" font-size="26" font-weight="700">Java2Diagram</text>
-    <text x="21" y="86" fill="#c0cadd" font-size="14">Turn Java source into exportable</text>
-    <text x="21" y="105" fill="#c0cadd" font-size="14">architecture diagrams.</text>
-    <text x="21" y="135" fill="var(--accent)" font-size="12" font-weight="600">Java / JavaParser / PlantUML</text>
+  <defs>
+    <linearGradient id="card-bg" x2="100%" y2="100%">
+      <stop stop-color="#142238"/>
+      <stop offset="1" stop-color="#0e1726"/>
+    </linearGradient>
+    <linearGradient id="card-edge" x2="100%" y2="100%">
+      <stop stop-color="#ffc28c" stop-opacity=".65"/>
+      <stop offset=".6" stop-color="#344760"/>
+      <stop offset="1" stop-color="#2b394f"/>
+    </linearGradient>
+    <radialGradient id="card-light">
+      <stop stop-color="#ffc28c" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#ffc28c" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="card-bounds"><rect x="1" y="1" width="898" height="188" rx="18"/></clipPath>
+  </defs>
+  <rect x="1" y="1" width="898" height="188" rx="18" fill="url(#card-bg)"/>
+  <ellipse cx="788" cy="67" rx="315" ry="162" fill="url(#card-light)" clip-path="url(#card-bounds)"/>
+  <rect x="1" y="1" width="898" height="188" rx="18" fill="none" stroke="url(#card-edge)" stroke-width="1.5"/>
+  <g class="ui">
+    <rect x="29" y="26" width="14" height="3" rx="1.5" fill="#ffc28c"/>
+    <text x="52" y="33" font-size="13" font-weight="700" letter-spacing="1.3" fill="#ffc28c">STATIC ANALYSIS</text>
+    <text x="28" y="79" font-size="36" font-weight="750" letter-spacing="-.75" fill="var(--ink)">Java2Diagram</text>
+    <text x="30" y="109" font-size="17.5" fill="var(--muted)">Turn Java source trees into</text>
+    <text x="30" y="132" font-size="17.5" fill="var(--muted)">exportable architecture diagrams.</text>
+    <text x="30" y="163" font-size="14" font-weight="600" fill="#ffc28c">Java  /  JavaParser  /  PlantUML</text>
   </g>
-  <g aria-hidden="true">
-    <path d="M346 52h22l8 8v47h-30zM368 52v9h8m-24 12h17m-17 8h17m-17 8h11" fill="none" stroke="var(--edge)" stroke-width="2" stroke-linejoin="round"/>
-    <path d="M377 80h26m-5-5 5 5-5 5m32-6v11m-15 0h30m-30 0v9m30-9v9" fill="none" stroke="var(--edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-    <g fill="var(--panel)" stroke="var(--accent)" stroke-width="2">
-      <rect x="419" y="65" width="22" height="14" rx="3"/>
-      <rect x="406" y="99" width="18" height="11" rx="3"/>
-      <rect x="436" y="99" width="18" height="11" rx="3"/>
-    </g>
-    <circle class="motion" fill="var(--accent)" r="3">
-      <animateMotion dur="3s" repeatCount="indefinite" path="M380 80H403"/>
-    </circle>
+  <g transform="translate(422 18)" aria-hidden="true">
+    <style>
+  .j2d-caption { font: 600 9px ui-monospace, Consolas, monospace; letter-spacing: 1.1px }
+  .j2d-code { font: 11px ui-monospace, Consolas, monospace }
+  .j2d-node { font: 600 9px ui-monospace, Consolas, monospace }
+  .j2d-active { opacity: .28 }
+  .j2d-link { stroke-dasharray: 44; stroke-dashoffset: 0 }
+  .j2d-token { opacity: 0 }
+  @media (prefers-reduced-motion: no-preference) {
+    .j2d-active { animation: j2d-select 7.2s ease-in-out infinite }
+    .j2d-token { animation: j2d-pass 7.2s ease-in-out infinite }
+    .j2d-link { animation: j2d-draw 7.2s cubic-bezier(.22,.72,.3,1) infinite }
+    .j2d-child { transform-box: fill-box; transform-origin: 50% 50%; animation: j2d-place 7.2s cubic-bezier(.22,.72,.3,1) infinite }
+    .j2d-ready { animation: j2d-reveal 7.2s ease-in-out infinite }
+    .j2d-child-b { animation-delay: .12s }
+  }
+  @keyframes j2d-select { 0%, 5% { opacity: .10 } 18%, 32% { opacity: .38 } 43%, 90% { opacity: .12 } 100% { opacity: .10 } }
+  @keyframes j2d-pass { 0%, 25% { opacity: 0; transform: translateX(0) } 31% { opacity: 1 } 48% { opacity: 1; transform: translateX(36px) } 53%, 100% { opacity: 0; transform: translateX(36px) } }
+  @keyframes j2d-draw { 0%, 36% { stroke-dashoffset: 44; opacity: .18 } 61%, 87% { stroke-dashoffset: 0; opacity: 1 } 100% { stroke-dashoffset: 44; opacity: .18 } }
+  @keyframes j2d-place { 0%, 45% { opacity: .44; transform: translateY(5px) } 65%, 89% { opacity: 1; transform: translateY(0) } 100% { opacity: .44; transform: translateY(5px) } }
+  @keyframes j2d-reveal { 0%, 54% { opacity: .36 } 69%, 89% { opacity: 1 } 100% { opacity: .36 } }
+</style>
+<rect x="0.5" y="0.5" width="457" height="153" rx="12" fill="var(--panel)" stroke="var(--line)"/>
+<path d="M192.5 1 V153 M1 29.5 H457" fill="none" stroke="var(--line)"/>
+<text x="14" y="19" fill="var(--muted)" class="j2d-caption">01 / SOURCE</text>
+<text x="208" y="19" fill="var(--muted)" class="j2d-caption">02 / DIAGRAM</text>
+<g fill="var(--muted)" opacity=".75" class="j2d-caption">
+  <text x="14" y="50">01</text><text x="14" y="70">02</text><text x="14" y="90">03</text><text x="14" y="110">04</text>
+</g>
+<rect class="j2d-active" x="8" y="55" width="173" height="40" rx="5" fill="var(--accent)"/>
+<rect x="8" y="55" width="2" height="40" rx="1" fill="var(--accent)"/>
+<g class="j2d-code">
+  <text x="34" y="50" fill="var(--ink)"><tspan fill="var(--accent)">class</tspan> Order {</text>
+  <text x="34" y="70" fill="var(--ink)" xml:space="preserve">  Customer buyer;</text>
+  <text x="34" y="90" fill="var(--ink)" xml:space="preserve">  Item[] items;</text>
+  <text x="34" y="110" fill="var(--ink)">}</text>
+</g>
+<path d="M15 125.5 H176" stroke="var(--line)"/>
+<text x="15" y="140" fill="var(--muted)" class="j2d-caption">ORDER.JAVA</text>
+<path d="M179 77 H218" stroke="var(--line)"/>
+<path d="M213 72 L218 77 L213 82" fill="none" stroke="var(--accent)" stroke-linecap="round" stroke-linejoin="round"/>
+<rect class="j2d-token" x="175" y="74" width="8" height="6" rx="2" fill="var(--accent)"/>
+<g stroke="var(--line)" stroke-width="1.5" fill="none">
+  <path d="M332 75 V88 H266 V100"/><path d="M332 75 V88 H398 V100"/>
+</g>
+<g stroke="var(--accent)" stroke-width="1.5" fill="none">
+  <path class="j2d-link" d="M332 75 V88 H266 V100" pathLength="44"/><path class="j2d-link" d="M332 75 V88 H398 V100" pathLength="44"/>
+</g>
+<rect x="290.5" y="46.5" width="83" height="29" rx="6" fill="var(--panel)" stroke="var(--accent)"/>
+<path d="M305 58 h8 M305 61 h5 M305 64 h7" stroke="var(--accent)" stroke-linecap="round"/>
+<text x="321" y="64" fill="var(--ink)" class="j2d-node">Order</text>
+<g class="j2d-child">
+  <rect x="223.5" y="99.5" width="85" height="24" rx="5" fill="var(--panel)" stroke="var(--line)"/>
+  <text x="266" y="115" text-anchor="middle" fill="var(--ink)" class="j2d-node">Customer</text>
+</g>
+<g class="j2d-child j2d-child-b">
+  <rect x="355.5" y="99.5" width="85" height="24" rx="5" fill="var(--panel)" stroke="var(--line)"/>
+  <text x="398" y="115" text-anchor="middle" fill="var(--ink)" class="j2d-node">Item [ ]</text>
+</g>
+<g class="j2d-ready">
+  <path d="m210 138 2 2 4-5" fill="none" stroke="var(--accent)" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="223" y="141" fill="var(--muted)" class="j2d-caption">2 RELATIONSHIPS</text>
+</g>
   </g>
 </svg>
