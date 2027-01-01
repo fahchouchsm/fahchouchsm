@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="454" viewBox="0 0 1080 454" role="img" aria-labelledby="title desc">
+  <title id="title">Smart City routing through AuthGateway</title>
+  <desc id="desc">Spring Boot validates the token and passes the user's ID and role to the service selected by the request path. Four routes serve city reports, events, bus transit and jobs.</desc>
+  <defs>
+    <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".9" fill="#92aec5" opacity=".16"/></pattern>
+    <linearGradient id="gateway" x2="0" y2="1"><stop stop-color="#123834"/><stop offset="1" stop-color="#0c2126"/></linearGradient>
+    <radialGradient id="halo"><stop stop-color="#41efbc" stop-opacity=".1"/><stop offset="1" stop-color="#41efbc" stop-opacity="0"/></radialGradient>
+    <style>
+      text { font-family: system-ui, sans-serif; fill: #f1f5fb; }
+      .muted { font-size: 17px; fill: #a4b7cb; }
+      .route { font-family: Consolas, monospace; font-size: 18px; }
+      .trace { opacity: 0; }
+      @media (prefers-reduced-motion: no-preference) {
+        .trace { animation: forward 9.6s linear infinite; }
+        @keyframes forward {
+          0% { stroke-dashoffset: 20; opacity: 0; }
+          3%, 18% { opacity: 1; }
+          22%, 100% { stroke-dashoffset: -100; opacity: 0; }
+        }
+      }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="1078" height="452" rx="21" fill="#0c1420" stroke="#2a394c" stroke-width="2"/>
+  <rect x="2" y="2" width="1076" height="450" rx="20" fill="url(#grid)"/>
+  <ellipse cx="381" cy="227" rx="268" ry="222" fill="url(#halo)"/>
+  <g fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="55" y="151" width="86" height="60" rx="7" fill="#162536" stroke="#90a6c0" stroke-width="2.4"/>
+    <path d="M55 167h86M43 217h110l-8 6H51Z" stroke="#90a6c0" stroke-width="2.4"/>
+    <path d="M90 181l-7 7 7 7m16-14 7 7-7 7m-5-17-6 20" stroke="#bdd6fb" stroke-width="2.6"/>
+    <path d="M64 159h1m7 0h1m7 0h1" stroke="#9eb8d1" stroke-width="3"/>
+    <path d="M168 227h76m-8-7 8 7-8 7" stroke="#8daac7" stroke-width="2.5"/>
+  </g>
+  <g text-anchor="middle">
+    <text x="98" y="261" font-size="22" font-weight="650">Client</text>
+    <text x="98" y="289" class="muted">API request</text>
+    <text x="205" y="211" class="route" style="fill:#a9c2dd">JWT</text>
+  </g>
+  <rect x="258" y="73" width="250" height="308" rx="21" fill="url(#gateway)" stroke="#4fc8ae" stroke-width="1.6"/>
+  <g text-anchor="middle">
+    <path d="M383 98l25 9v17c0 17-14 28-25 33-11-5-25-16-25-33v-17Z" fill="#174c45" stroke="#7ff5cd" stroke-width="2.5"/>
+    <path d="M372 126l8 8 15-17" fill="none" stroke="#7ff5cd" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.5"/>
+    <text x="383" y="197" font-size="28" font-weight="700">AuthGateway</text>
+    <text x="383" y="224" font-size="17" style="fill:#82dcc2">Spring Boot</text>
+    <path d="M284 248h198" stroke="#345951"/>
+    <text x="383" y="281" font-size="18">Verify token</text>
+    <text x="383" y="310" font-size="18">Attach user ID and role</text>
+    <text x="383" y="346" class="muted">MySQL  ·  Redis</text>
+  </g>
+  <g>
+    <path d="M509 227H547C598 227 562 68 618 68H665" fill="none" stroke="#69d6ff" stroke-opacity=".62" stroke-width="2"/>
+    <path d="M509 227H547C598 227 562 68 618 68H665" class="trace" pathLength="100" fill="none" stroke="#69d6ff" stroke-width="3" stroke-linecap="round" stroke-dasharray="17 120" style="animation-delay:0.0s"/>
+    <path d="M657 63l9 5-9 5" fill="none" stroke="#69d6ff" stroke-width="2" stroke-linejoin="round"/>
+    <g transform="translate(676 25)">
+      <rect width="377" height="86" rx="14" fill="#131f2f" stroke="#32435a"/>
+      <rect x="15" y="17" width="52" height="52" rx="13" fill="#69d6ff" opacity=".09"/>
+      <g transform="translate(24 26)" fill="none" stroke="#69d6ff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 31V10L17 4v27M17 13h13v18M1 31h32M9 13h2m-2 6h2m-2 6h2m12-6h2m-2 6h2"/></g>
+      <text x="83" y="37" font-size="21" font-weight="650">FixMyCity</text>
+      <text x="83" y="63" class="muted">Civic reports</text>
+      <text x="361" y="50" text-anchor="end" class="route" style="fill:#69d6ff">/api/city/</text>
+    </g>
+  </g>
+  <g>
+    <path d="M509 227H547C598 227 562 174 618 174H665" fill="none" stroke="#f8b881" stroke-opacity=".62" stroke-width="2"/>
+    <path d="M509 227H547C598 227 562 174 618 174H665" class="trace" pathLength="100" fill="none" stroke="#f8b881" stroke-width="3" stroke-linecap="round" stroke-dasharray="17 120" style="animation-delay:2.4s"/>
+    <path d="M657 169l9 5-9 5" fill="none" stroke="#f8b881" stroke-width="2" stroke-linejoin="round"/>
+    <g transform="translate(676 131)">
+      <rect width="377" height="86" rx="14" fill="#131f2f" stroke="#32435a"/>
+      <rect x="15" y="17" width="52" height="52" rx="13" fill="#f8b881" opacity=".09"/>
+      <g transform="translate(24 26)" fill="none" stroke="#f8b881" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="28" height="25" rx="5"/><path d="M10 3v7m14-7v7M3 14h28M10 22l5 4 8-8"/></g>
+      <text x="83" y="37" font-size="21" font-weight="650">EventsHandler</text>
+      <text x="83" y="63" class="muted">Local events</text>
+      <text x="361" y="50" text-anchor="end" class="route" style="fill:#f8b881">/api/event/</text>
+    </g>
+  </g>
+  <g>
+    <path d="M509 227H547C598 227 562 280 618 280H665" fill="none" stroke="#bcabff" stroke-opacity=".62" stroke-width="2"/>
+    <path d="M509 227H547C598 227 562 280 618 280H665" class="trace" pathLength="100" fill="none" stroke="#bcabff" stroke-width="3" stroke-linecap="round" stroke-dasharray="17 120" style="animation-delay:4.8s"/>
+    <path d="M657 275l9 5-9 5" fill="none" stroke="#bcabff" stroke-width="2" stroke-linejoin="round"/>
+    <g transform="translate(676 237)">
+      <rect width="377" height="86" rx="14" fill="#131f2f" stroke="#32435a"/>
+      <rect x="15" y="17" width="52" height="52" rx="13" fill="#bcabff" opacity=".09"/>
+      <g transform="translate(24 26)" fill="none" stroke="#bcabff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="24" height="25" rx="5"/><path d="M6 9h22M5 19h24M10 29v3m14-3v3M10 23h2m10 0h2"/></g>
+      <text x="83" y="37" font-size="21" font-weight="650">BusWay</text>
+      <text x="83" y="63" class="muted">Transit &amp; stops</text>
+      <text x="361" y="50" text-anchor="end" class="route" style="fill:#bcabff">/api/busway/</text>
+    </g>
+  </g>
+  <g>
+    <path d="M509 227H547C598 227 562 386 618 386H665" fill="none" stroke="#6de3b1" stroke-opacity=".62" stroke-width="2"/>
+    <path d="M509 227H547C598 227 562 386 618 386H665" class="trace" pathLength="100" fill="none" stroke="#6de3b1" stroke-width="3" stroke-linecap="round" stroke-dasharray="17 120" style="animation-delay:7.2s"/>
+    <path d="M657 381l9 5-9 5" fill="none" stroke="#6de3b1" stroke-width="2" stroke-linejoin="round"/>
+    <g transform="translate(676 343)">
+      <rect width="377" height="86" rx="14" fill="#131f2f" stroke="#32435a"/>
+      <rect x="15" y="17" width="52" height="52" rx="13" fill="#6de3b1" opacity=".09"/>
+      <g transform="translate(24 26)" fill="none" stroke="#6de3b1" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="10" width="30" height="21" rx="4"/><path d="M11 9V6a3 3 0 0 1 3-3h6a3 3 0 0 1 3 3v3M2 17q15 9 30 0M17 19v5"/></g>
+      <text x="83" y="37" font-size="21" font-weight="650">JobFinder</text>
+      <text x="83" y="63" class="muted">Local jobs</text>
+      <text x="361" y="50" text-anchor="end" class="route" style="fill:#6de3b1">/api/jobs/</text>
+    </g>
+  </g>
+</svg>
