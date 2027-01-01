@@ -1,107 +1,58 @@
-<a href="https://fahchouch-mohammed.work">
-  <picture>
-    <source media="(max-width: 960px)" srcset="assets/profile-mobile.png">
-    <img width="100%" src="assets/profile.png" alt="Mohammed Fahchouch. Developer tools and distributed systems. The ring represents 25 commits to Smart City in silver and six to Remise in blue.">
-  </picture>
-</a>
+# Mohammed Fahchouch
 
-**[Portfolio](https://fahchouch-mohammed.work)**  ·  [CV (PDF)](https://fahchouch-mohammed.work/cv/CV_Fahchouch_Mohammed.pdf)  ·  [LinkedIn](https://www.linkedin.com/in/fahchchouch-mohammed/)  ·  [Email](mailto:fahchouchmd@gmail.com)
+I work on developer tools and distributed systems in Java and TypeScript. I'm in my final year at EHEIM Oujda and looking for a **4–6 month PFE internship starting in February 2027**.
 
-I work mainly in Java and TypeScript. I'm in my final year at EHEIM Oujda and looking for a **4–6 month PFE internship starting in February 2027**.
+[Portfolio](https://fahchouch-mohammed.work) · [CV](https://fahchouch-mohammed.work/cv/CV_Fahchouch_Mohammed.pdf) · [LinkedIn](https://www.linkedin.com/in/fahchchouch-mohammed/) · [Email](mailto:fahchouchmd@gmail.com)
 
-## [BetterGit](https://github.com/fahchouchsm/betterGit-desktop)
+## BetterGit
 
-During my internship at CHU Mohammed VI in Oujda, I built a [Java Git engine](https://github.com/fahchouchsm/betterGit-core) and a [Tauri desktop client](https://github.com/fahchouchsm/betterGit-desktop). Drag files into staging, draft a commit message from the diff, or select a commit to see what changed.
+I built [Desktop](https://github.com/fahchouchsm/betterGit-desktop) and [Core](https://github.com/fahchouchsm/betterGit-core) during my internship at CHU Mohammed VI in Oujda.
 
-<a href="https://github.com/fahchouchsm/betterGit-desktop/commit/f1cb26741cb3c1a0149ac2838e91a4e7558dfcda">
-  <picture>
-    <source media="(max-width: 960px)" srcset="assets/bettergit-compact.svg">
-    <img width="100%" src="assets/bettergit-workbench.svg" alt="BetterGit Desktop commit history with matching code changes from f1cb267, 7dd9bf3, and 739b77e.">
-  </picture>
-</a>
+```text
+React + TypeScript
+  └─ Tauri (Rust)
+     ├─ Git CLI
+     └─ Java Core
+```
 
-## Team contributions
+The [TypeScript bridge](https://github.com/fahchouchsm/betterGit-desktop/blob/main/src/lib/bridge.ts) invokes [Rust commands](https://github.com/fahchouchsm/betterGit-desktop/blob/main/src-tauri/src/lib.rs). Rust calls Git directly for status, diffs and staging. For commit documentation, it runs a [Java entry point](https://github.com/fahchouchsm/betterGit-core/tree/main/src/main/java/io/fahchouchsm/betterGitCore/api) and parses JSON from stdout.
 
-### [Smart City](https://github.com/Mouhammed2/smart-city)
+## [Smart City](https://github.com/Mouhammed2/smart-city)
 
-I built [AuthGateway](https://github.com/fahchouchsm/auth-gateway-springboot) in Spring Boot to authenticate requests for four city services. The gateway checks the JWT and forwards the user's ID and role to the service that matches the request path.
+I built [AuthGateway](https://github.com/fahchouchsm/auth-gateway-springboot) with Spring Cloud Gateway MVC. The [JWT filter](https://github.com/fahchouchsm/auth-gateway-springboot/blob/main/src/main/java/ehei/pfa/authGetway/filters/JwtAuthFilter.java) authenticates protected requests. [GatewayConfig](https://github.com/fahchouchsm/auth-gateway-springboot/blob/main/src/main/java/ehei/pfa/authGetway/config/GatewayConfig.java) matches a [path prefix](https://github.com/fahchouchsm/auth-gateway-springboot/blob/main/src/main/resources/microservices.json) and forwards `X-User-Id` and `X-User-Role` to the service.
 
-I updated the React app to [restore the previous page after sign-in](https://github.com/Mouhammed2/smart-city/pull/1) when a session expires. I also helped configure [Docker and Nginx](https://github.com/Mouhammed2/smart-city/pull/2) for deployment.
+```text
+AuthGateway
+├─ /api/city/    FixMyCity
+├─ /api/event/   EventsHandler
+├─ /api/busway/  BusWay
+└─ /api/jobs/    JobFinder
+```
 
-<a href="https://github.com/fahchouchsm/auth-gateway-springboot/blob/main/src/main/resources/microservices.json">
-  <picture>
-    <source media="(max-width: 960px)" srcset="assets/smart-city-compact.svg">
-    <img width="100%" src="assets/smart-city.svg" alt="AuthGateway routes /api/city/ to FixMyCity, /api/event/ to EventsHandler, /api/busway/ to BusWay, and /api/jobs/ to JobFinder.">
-  </picture>
-</a>
-
-<details>
-<summary>Explore the four services and the gateway code</summary>
-
-Docker Compose connects the platform's 11 containers. The [route configuration](https://github.com/fahchouchsm/auth-gateway-springboot/blob/main/src/main/resources/microservices.json) maps each path to a service. [GatewayConfig.java](https://github.com/fahchouchsm/auth-gateway-springboot/blob/main/src/main/java/ehei/pfa/authGetway/config/GatewayConfig.java) handles forwarding.
-
-- [FixMyCity](https://github.com/fahchouchsm/fixmycity) handles registration and models civic reports in ASP.NET Core and SQL Server.
-- **EventsHandler** manages city events with ASP.NET Core and PostgreSQL.
-- **BusWay** uses Spring Boot and PostGIS for routes, stops, and geographic queries.
-- **JobFinder** covers vacancies and applications with Symfony and Doctrine.
-
-</details>
-
-### [Remise](https://github.com/ahmedbouabdallaoui/Remise)
-
-I added [Spring JDBC queries for discount rules](https://github.com/ahmedbouabdallaoui/Remise/commit/02fcd00e778b5f6d3d076f96fd45609c357125cc) and [endpoints to create and retrieve transactions](https://github.com/ahmedbouabdallaoui/Remise/commit/fca556411475232cba3114e4e37670217c5936b5). Each transaction records the amount before and after the discount.
+My work in the shared repository covers [session expiry and return URLs](https://github.com/Mouhammed2/smart-city/pull/1) and [Docker and Nginx configuration](https://github.com/Mouhammed2/smart-city/pull/2). The [FixMyCity API](https://github.com/fahchouchsm/fixmycity) uses ASP.NET Core, EF Core and SQL Server.
 
 ## [JobMa](https://github.com/fahchouchsm/jobma)
 
-A React Native and Expo app for job seekers in Morocco. Filter openings by city and work mode, save offers, and track applications through interviews.
+The React Native app uses Expo Router. The [jobs service](https://github.com/fahchouchsm/jobma/blob/main/services/jobs-service.ts) can render the first page from [AsyncStorage](https://github.com/fahchouchsm/jobma/blob/main/lib/cache.ts) while it refreshes the feed over HTTP. The feed goes stale after 10 minutes. Offer details use a 100-entry LRU cache with a 30-minute TTL.
 
-<a href="https://github.com/fahchouchsm/jobma">
-  <picture>
-    <source media="(max-width: 960px)" srcset="assets/jobma-mobile.png">
-    <img width="100%" src="assets/jobma.png" alt="Dark JobMa design preview with a sample hybrid developer opening in Casablanca and its progress from application to interview.">
-  </picture>
-</a>
-
-<sub>Dark mode concept with sample data. [View both screens](assets/jobma.png)</sub>
+The [mapper](https://github.com/fahchouchsm/jobma/blob/main/services/offer-mapper.ts) converts both cached and fresh API responses from `Offer` to `JobListing`, so the screens use the same type either way.
 
 ## [CasaChores](https://github.com/fahchouchsm/CasaChores)
 
-Compare local service providers by neighborhood, price, and rating, then message them directly. I built the search interface in React and TypeScript and the chat service with Node.js and Socket.IO.
+The React client calls a [Node.js and Express API](https://github.com/fahchouchsm/CasaChores/blob/master/server/app.js) over HTTP. For chat, the [client components](https://github.com/fahchouchsm/CasaChores/tree/master/client/src/components/chat) post messages to `/chat/send/msg` and fetch history from `/chat/get/history/:user`. The [chat router](https://github.com/fahchouchsm/CasaChores/blob/master/server/router/events/chat.js) authenticates both requests and queries MongoDB through [Mongoose](https://github.com/fahchouchsm/CasaChores/blob/master/server/schema/chatSchema.js).
 
-<a href="https://github.com/fahchouchsm/CasaChores">
-  <picture>
-    <source media="(max-width: 960px)" srcset="assets/casachores-mobile.png">
-    <img width="100%" src="assets/casachores-demo.png" alt="Three sample home-cleaning listings in Casablanca with prices, ratings, neighborhoods, and contact options.">
-  </picture>
-</a>
+## [Remise](https://github.com/ahmedbouabdallaoui/Remise)
 
-<sub>Search concept with sample listings and stock photography.</sub>
-<!-- Pexels photos in display order https://www.pexels.com/photo/3768914/ | https://www.pexels.com/photo/6195132/ | https://www.pexels.com/photo/5591831/ -->
+I contributed the [transaction endpoints](https://github.com/ahmedbouabdallaoui/Remise/commit/fca556411475232cba3114e4e37670217c5936b5) and [Spring JDBC repositories](https://github.com/ahmedbouabdallaoui/Remise/commit/02fcd00e778b5f6d3d076f96fd45609c357125cc). The service selects a discount rule by amount range, then stores the rule ID and the amounts before and after the discount.
 
-## [Portfolio case studies](https://fahchouch-mohammed.work/#projets)
+## [Other engineering work](https://fahchouch-mohammed.work/#projets)
 
-- **MySQL Compass** · During my internship at SRMO, I built a desktop database explorer that generates test data. It sorts tables by their foreign keys so parent rows exist before other rows reference them.
-- **Machine learning pipeline** · I prepared datasets in pandas, trained regression and nearest-neighbor models, and served predictions through a FastAPI endpoint running in Docker.
+- **MySQL Compass** uses Electron and React for the UI and Node.js for database access. The test data generator sorts tables by foreign-key dependencies before inserting rows in batches.
+- **ML pipeline** separates model training in Python from inference in a Dockerized FastAPI service.
 
-## More projects
+## More repositories
 
 - **Web** &nbsp; [Skillz Hire](https://github.com/fahchouchsm/Skillz_Hire) · [Monark](https://github.com/fahchouchsm/Monark-Ecom-Web-App) · [Club Sportif](https://github.com/fahchouchsm/clubSportifWeb) · [Oh Barber Dijon](https://github.com/fahchouchsm/Oh-Barber-DIJON) · [Portfolio](https://github.com/fahchouchsm/Portfolio)
 - **Java** &nbsp; [Java2Diagram](https://github.com/fahchouchsm/Java2Diagram) · [JavaFX TCP Chat](https://github.com/fahchouchsm/ChatAppJavaTCP-JavaFX)
 - **Language learning** &nbsp; [Le Défi Français](https://github.com/fahchouchsm/Le-Defi-Francais) · [TCF Coach](https://github.com/fahchouchsm/tcf-c1-trainer)
 - **Devices** &nbsp; [Cold Chain IoT](https://github.com/fahchouchsm/espWeather) · [Ulauncher Bluetooth](https://github.com/fahchouchsm/ulauncher-bluetooth-manager-extention)
-
-<details>
-<summary>See Java2Diagram turn Java code into UML</summary>
-
-```bash
-java2diagram src/main/java -f svg -o diagram.svg
-```
-
-<img width="620" src="assets/java2diagram-blackjack.png" alt="UML generated from a Blackjack project showing the controller, players, dealer and cards.">
-</details>
-
-<details>
-<summary>Preview my portfolio homepage</summary>
-<br>
-<a href="https://fahchouch-mohammed.work"><img width="100%" src="assets/portfolio-home.png" alt="My portfolio homepage with projects, experience, and résumé."></a>
-</details>
