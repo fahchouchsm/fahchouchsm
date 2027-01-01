@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="288" viewBox="0 0 400 288" role="img" aria-labelledby="title">
   <title id="title">AuthGateway routes to four city services</title>
   <style>
-    text { font: 500 18px "Segoe UI", system-ui, sans-serif; fill: #1d2525; }
-    .note { font: 15px "Cascadia Mono", Consolas, monospace; fill: #505958; text-anchor: end; }
-    .lines { fill: none; stroke: #b9bdb7; stroke-width: 4; stroke-linecap: round; }
-    .active { stroke: #b63817; stroke-dasharray: 100 100; opacity: 0; }
+    text { font: 500 18px "Segoe UI", system-ui, sans-serif; fill: #f4f6ff; }
+    .note { font: 15px "Cascadia Mono", Consolas, monospace; fill: #b5c8e4; text-anchor: end; }
+    .lines { fill: none; stroke: #536885; stroke-width: 4; stroke-linecap: round; }
+    .active { stroke: #ffb673; stroke-dasharray: 100 100; opacity: 0; }
     @media (prefers-reduced-motion: no-preference) {
       .active { animation: route 12s cubic-bezier(.22,1,.36,1) var(--start) infinite; }
     }
@@ -15,7 +15,7 @@
       25%, 100% { opacity: 0; stroke-dashoffset: 0; }
     }
   </style>
-  <rect width="400" height="288" fill="#f8f6f0"/>
+  <rect width="400" height="288" fill="#101d33"/>
   <g class="lines">
     <path d="M28 36V228L52 252H64M28 60L52 84H64M28 116L52 140H64M28 172L52 196H64"/>
     <path class="active" style="--start:-1.5s" pathLength="100" d="M28 36V60L52 84H64"/>
@@ -23,14 +23,14 @@
     <path class="active" style="--start:-7.5s" pathLength="100" d="M28 36V172L52 196H64"/>
     <path class="active" style="--start:-4.5s" pathLength="100" d="M28 36V228L52 252H64"/>
   </g>
-  <g stroke="#1d2525" stroke-width="2.5" fill="#f8f6f0">
-    <circle cx="28" cy="32" r="11"/><circle cx="28" cy="32" r="3" fill="#1d2525"/>
+  <g stroke="#f4f6ff" stroke-width="2.5" fill="#101d33">
+    <circle cx="28" cy="32" r="11"/><circle cx="28" cy="32" r="3" fill="#f4f6ff"/>
     <circle cx="64" cy="84" r="5"/><circle cx="64" cy="140" r="5"/>
     <circle cx="64" cy="196" r="5"/><circle cx="64" cy="252" r="5"/>
   </g>
   <text x="52" y="39" style="font-size:21px;font-weight:600">AuthGateway</text>
   <text x="380" y="38" class="note">Spring Boot</text>
-  <path d="M80 112H380M80 168H380M80 224H380" stroke="#d9dad4"/>
+  <path d="M80 112H380M80 168H380M80 224H380" stroke="#2b405d"/>
   <text x="80" y="90">FixMyCity</text><text class="note" x="380" y="90">/api/city/</text>
   <text x="80" y="146">EventsHandler</text><text class="note" x="380" y="146">/api/event/</text>
   <text x="80" y="202">BusWay</text><text class="note" x="380" y="202">/api/busway/</text>

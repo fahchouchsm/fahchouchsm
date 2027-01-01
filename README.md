@@ -1,82 +1,94 @@
-# Mohammed Fahchouch
+<a href="https://fahchouch-mohammed.work">
+  <picture>
+    <source media="(max-width: 960px)" srcset="assets/oujda-mobile.png">
+    <img width="100%" src="assets/oujda.png" alt="Mohammed Fahchouch, software engineering student in Oujda, Morocco. Visit my portfolio.">
+  </picture>
+</a>
 
-I build backend services, developer tools, and web and mobile apps. I'm a fifth-year software engineering student at **EHEIM Oujda**, looking for a **4–6 month PFE internship starting February 2027**.
+**[Portfolio](https://fahchouch-mohammed.work)**  ·  [CV (PDF)](https://fahchouch-mohammed.work/cv/CV_Fahchouch_Mohammed.pdf)  ·  [LinkedIn](https://www.linkedin.com/in/fahchchouch-mohammed/)  ·  [Email](mailto:fahchouchmd@gmail.com)
 
-[Visit my portfolio](https://fahchouch-mohammed.work) · [LinkedIn](https://www.linkedin.com/in/fahchchouch-mohammed) · [Email](mailto:fahchouchmd@gmail.com)
+I'm a final-year student at EHEIM Oujda looking for a **4–6 month PFE internship starting in February 2027**. I build developer tools, backend services, and mobile apps with Java and TypeScript.
 
-<a href="https://fahchouch-mohammed.work"><img width="100%" src="assets/portfolio-home.png" alt="Homepage of Mohammed Fahchouch's portfolio, with links to projects, experience, and his résumé"></a>
+## [JobMa](https://github.com/fahchouchsm/jobma)
 
-## Smart City
+A React Native and Expo app for job seekers in Morocco. Filter openings by city and work mode, save offers, and track applications through interviews.
 
-I built [AuthGateway](https://github.com/fahchouchsm/auth-gateway-springboot) in Spring Boot to handle authentication for four city services. It checks the JWT and forwards the user's ID and role to the service matching the request path. Docker Compose connects the platform's 11 containers.
+<a href="https://github.com/fahchouchsm/jobma">
+  <picture>
+    <source media="(max-width: 960px)" srcset="assets/jobma-mobile.png">
+    <img width="100%" src="assets/jobma.png" alt="Dark JobMa design preview with a sample hybrid developer opening in Casablanca and its progress from application to interview.">
+  </picture>
+</a>
 
-<picture>
-  <source media="(max-width: 700px)" srcset="assets/smart-city-compact.svg">
-  <img width="100%" src="assets/smart-city.svg" alt="AuthGateway routes /api/city/ to FixMyCity, /api/event/ to EventsHandler, /api/busway/ to BusWay, and /api/jobs/ to JobFinder.">
-</picture>
+<sub>Dark mode concept with sample data. [View both screens](assets/jobma.png)</sub>
 
-| Service | What it handles | Technology |
-| --- | --- | --- |
-| [FixMyCity](https://github.com/fahchouchsm/fixmycity) | User registration and the data model for civic reports | ASP.NET Core, EF Core, SQL Server |
-| EventsHandler | City events and administration | ASP.NET Core, PostgreSQL |
-| BusWay | Bus lines, stops, and geographic queries | Spring Boot, PostGIS |
-| JobFinder | Local vacancies and applications | Symfony, Doctrine |
+## [BetterGit](https://github.com/fahchouchsm/betterGit-desktop)
 
-[Route configuration](https://github.com/fahchouchsm/auth-gateway-springboot/blob/main/src/main/resources/microservices.json) · [Request forwarding](https://github.com/fahchouchsm/auth-gateway-springboot/blob/main/src/main/java/ehei/pfa/authGetway/config/GatewayConfig.java)
+During my internship at CHU Mohammed VI in Oujda, I built a [Java Git engine](https://github.com/fahchouchsm/betterGit-core) and a [Tauri desktop client](https://github.com/fahchouchsm/betterGit-desktop). Drag files into staging, draft a commit message from the diff, or select a commit to see what changed.
 
-## Developer tools
+<a href="https://github.com/fahchouchsm/betterGit-desktop/commit/f1cb26741cb3c1a0149ac2838e91a4e7558dfcda">
+  <picture>
+    <source media="(max-width: 960px)" srcset="assets/bettergit-compact.svg">
+    <img width="100%" src="assets/bettergit-workbench.svg" alt="BetterGit Desktop commit history with matching code changes from f1cb267, 7dd9bf3, and 739b77e.">
+  </picture>
+</a>
 
-### BetterGit
+## [Smart City](https://github.com/fahchouchsm/auth-gateway-springboot)
 
-During my internship at CHU Mohammed VI in Oujda, I built a Git engine and a desktop client. The history view below uses three [commits from BetterGit Desktop](https://github.com/fahchouchsm/betterGit-desktop/commits/f1cb267) to show how selecting a commit reveals its changes.
+I built AuthGateway in Spring Boot to authenticate requests for four city services. It checks the JWT, matches the request path, and passes the user's ID and role to the right service.
 
-<picture>
-  <source media="(max-width: 700px)" srcset="assets/bettergit-compact.svg">
-  <img width="100%" src="assets/bettergit-workbench.svg" alt="BetterGit Desktop history showing patch excerpts from commits f1cb267, 7dd9bf3, and 739b77e.">
-</picture>
+<a href="https://github.com/fahchouchsm/auth-gateway-springboot/blob/main/src/main/resources/microservices.json">
+  <picture>
+    <source media="(max-width: 960px)" srcset="assets/smart-city-compact.svg">
+    <img width="100%" src="assets/smart-city.svg" alt="AuthGateway routes /api/city/ to FixMyCity, /api/event/ to EventsHandler, /api/busway/ to BusWay, and /api/jobs/ to JobFinder.">
+  </picture>
+</a>
 
-- [**Core**](https://github.com/fahchouchsm/betterGit-core) · Java 21, JGit, Picocli. Inspect repositories, stage selected changes, and draft commit messages from staged diffs.
-- [**Desktop**](https://github.com/fahchouchsm/betterGit-desktop) · Tauri, React, TypeScript. Browse branches and commits visually and stage changes by drag and drop.
+<details>
+<summary>Explore the four services and the gateway code</summary>
 
-### [Java2Diagram](https://github.com/fahchouchsm/Java2Diagram)
+Docker Compose connects the platform's 11 containers. The [route configuration](https://github.com/fahchouchsm/auth-gateway-springboot/blob/main/src/main/resources/microservices.json) maps each path to a service. [GatewayConfig.java](https://github.com/fahchouchsm/auth-gateway-springboot/blob/main/src/main/java/ehei/pfa/authGetway/config/GatewayConfig.java) handles forwarding.
 
-A CLI that reads Java source with JavaParser and turns classes and their relationships into PlantUML diagrams. Export to SVG, PNG, or PlantUML.
+- [FixMyCity](https://github.com/fahchouchsm/fixmycity) handles registration and models civic reports in ASP.NET Core and SQL Server.
+- **EventsHandler** manages city events with ASP.NET Core and PostgreSQL.
+- **BusWay** uses Spring Boot and PostGIS for routes, stops, and geographic queries.
+- **JobFinder** covers vacancies and applications with Symfony and Doctrine.
+
+</details>
+
+## [CasaChores](https://github.com/fahchouchsm/CasaChores)
+
+Compare local service providers by neighborhood, price, and rating, then message them directly. I built the search interface in React and TypeScript and the chat service with Node.js and Socket.IO.
+
+<a href="https://github.com/fahchouchsm/CasaChores">
+  <picture>
+    <source media="(max-width: 960px)" srcset="assets/casachores-mobile.png">
+    <img width="100%" src="assets/casachores-demo.png" alt="Three sample home-cleaning listings in Casablanca with prices, ratings, neighborhoods, and contact options.">
+  </picture>
+</a>
+
+<sub>Search concept with sample listings and stock photography.</sub>
+<!-- Pexels photos in display order https://www.pexels.com/photo/3768914/ | https://www.pexels.com/photo/6195132/ | https://www.pexels.com/photo/5591831/ -->
+
+## More projects
+
+- **Web** &nbsp; [Skillz Hire](https://github.com/fahchouchsm/Skillz_Hire) · [Monark](https://github.com/fahchouchsm/Monark-Ecom-Web-App) · [Club Sportif](https://github.com/fahchouchsm/clubSportifWeb) · [Oh Barber Dijon](https://github.com/fahchouchsm/Oh-Barber-DIJON) · [Portfolio](https://github.com/fahchouchsm/Portfolio)
+- **Java** &nbsp; [Java2Diagram](https://github.com/fahchouchsm/Java2Diagram) · [JavaFX TCP Chat](https://github.com/fahchouchsm/ChatAppJavaTCP-JavaFX)
+- **Language learning** &nbsp; [Le Défi Français](https://github.com/fahchouchsm/Le-Defi-Francais) · [TCF Coach](https://github.com/fahchouchsm/tcf-c1-trainer)
+- **Devices** &nbsp; [Cold Chain IoT](https://github.com/fahchouchsm/espWeather) · [Ulauncher Bluetooth](https://github.com/fahchouchsm/ulauncher-bluetooth-manager-extention)
+
+<details>
+<summary>See Java2Diagram turn Java code into UML</summary>
 
 ```bash
 java2diagram src/main/java -f svg -o diagram.svg
 ```
 
-<details>
-<summary>View a generated UML diagram for a Blackjack project</summary>
-<br>
-<img width="620" src="assets/java2diagram-blackjack.png" alt="Generated UML diagram of the Blackjack project's game controller, player, dealer, and card model">
+<img width="620" src="assets/java2diagram-blackjack.png" alt="UML generated from a Blackjack project showing the controller, players, dealer and cards.">
 </details>
 
-## Web & mobile
-
-### [CasaChores](https://github.com/fahchouchsm/CasaChores)
-
-A home-services marketplace built with React, TypeScript, Node.js, and Socket.IO. Customers can search by service and city, compare providers, and message them directly.
-
-<a href="https://github.com/fahchouchsm/CasaChores"><img width="100%" src="assets/casachores-demo.png" alt="CasaChores search concept showing three example home-cleaning services in Casablanca, with neighborhood, rating, price, and contact options."></a>
-
-<sub>Search concept for Casablanca with sample listings and stock photography.</sub>
-<!-- Pexels photos, in display order: https://www.pexels.com/photo/3768914/ | https://www.pexels.com/photo/6195132/ | https://www.pexels.com/photo/5591831/ -->
-
-### [JobMa](https://github.com/fahchouchsm/jobma)
-
-A React Native and Expo app for job seekers in Morocco. Filter opportunities by city and work mode, save offers, and track applications through interviews.
-
-<a href="https://github.com/fahchouchsm/jobma"><img width="100%" src="assets/jobma.png" alt="JobMa demo screens for discovering openings, reading a job description, and tracking applications."></a>
-
-## More projects
-
-- [**Le Défi Français**](https://github.com/fahchouchsm/Le-Defi-Francais) · An offline desktop app for TCF B2 practice with 24 levels and 300 original questions.
-- [**Cold Chain**](https://github.com/fahchouchsm/espWeather) · An ESP8266 sends temperature and humidity readings from a DHT11 sensor to a Django REST API.
-- [**Skillz Hire**](https://github.com/fahchouchsm/Skillz_Hire) · A freelance marketplace with seller profiles, service categories, and real-time messaging.
-
-## Core stack
-
-- **Backend:** Java 21, Spring Boot, C# / .NET, Node.js, Python
-- **Frontend & desktop:** TypeScript, React, Next.js, Tauri
-- **Data & tooling:** PostgreSQL, MySQL, Docker, CI/CD, Playwright, SonarQube
+<details>
+<summary>Preview my portfolio homepage</summary>
+<br>
+<a href="https://fahchouch-mohammed.work"><img width="100%" src="assets/portfolio-home.png" alt="My portfolio homepage with projects, experience, and résumé."></a>
+</details>

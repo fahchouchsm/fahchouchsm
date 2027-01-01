@@ -2,16 +2,16 @@
   <title id="title">Smart City request routing</title>
   <desc id="desc">The client sends a JWT to AuthGateway. Each request follows one of four paths to FixMyCity, EventsHandler, BusWay or JobFinder.</desc>
   <style>
-    svg { background: #f8f6f0; }
-    text { font: 500 23px "Segoe UI", system-ui, sans-serif; fill: #1d2525; }
-    .note { font: 17px "Cascadia Mono", Consolas, monospace; fill: #505958; }
+    text { font: 600 21px "Segoe UI", system-ui, sans-serif; fill: #f4f6ff; }
+    .note { font: 16px "Cascadia Mono", Consolas, monospace; fill: #b5c8e4; }
+    .detail { font: 15px "Segoe UI", system-ui, sans-serif; fill: #a3b9d8; }
     .station { font-weight: 600; }
-    .line { fill: none; stroke: #b9bdb7; stroke-width: 5; stroke-linecap: round; }
-    .stop { fill: #f8f6f0; stroke: #48504c; stroke-width: 3; }
+    .line { fill: none; stroke: #536885; stroke-width: 5; stroke-linecap: round; }
+    .stop { fill: #101d33; stroke: #879dbb; stroke-width: 3; }
     .selection { opacity: 0; }
-    .selection path { stroke: #b63817; stroke-width: 6; fill: none; stroke-linecap: round; }
-    .selection circle { fill: #b63817; }
-    .selection text { fill: #a42e12; }
+    .selection path { stroke: #ffb673; stroke-width: 6; fill: none; stroke-linecap: round; }
+    .selection circle { fill: #ffb673; }
+    .selection text { fill: #ffc28c; }
     @media (prefers-reduced-motion: no-preference) {
       .selection { animation: select 12s linear var(--start) infinite; }
       .selection path {
@@ -33,7 +33,7 @@
       10%, 100% { opacity: 1; }
     }
   </style>
-  <path d="M0 0H896V320H0Z" fill="#f8f6f0"/>
+  <rect width="896" height="320" fill="#101d33"/>
   <!-- Each route leaves the same interchange and ends on its own service row. -->
   <g class="line">
     <path d="M60 160H308Q320 160 332 148L420 60Q432 48 444 48H492"/>
@@ -41,7 +41,7 @@
     <path d="M308 160Q320 160 332 172L348 188Q360 200 372 200H492"/>
     <path d="M308 160Q320 160 332 172L420 260Q432 272 444 272H492"/>
   </g>
-  <g stroke="#d9dad4">
+  <g stroke="#2b405d">
     <path d="M516 84H868M516 160H868M516 236H868"/>
   </g>
   <g class="stop">
@@ -49,43 +49,49 @@
     <circle cx="492" cy="200" r="8"/><circle cx="492" cy="272" r="8"/>
   </g>
   <g>
-    <text x="516" y="56">FixMyCity</text>
-    <text x="516" y="128">EventsHandler</text>
-    <text x="516" y="208">BusWay</text>
-    <text x="516" y="280">JobFinder</text>
+    <text x="520" y="46">FixMyCity</text>
+    <text x="520" y="118">EventsHandler</text>
+    <text x="520" y="198">BusWay</text>
+    <text x="520" y="270">JobFinder</text>
+  </g>
+  <g>
+    <text class="detail" x="520" y="68">ASP.NET Core and SQL Server</text>
+    <text class="detail" x="520" y="140">ASP.NET Core and PostgreSQL</text>
+    <text class="detail" x="520" y="220">Spring Boot and PostGIS</text>
+    <text class="detail" x="520" y="292">Symfony and Doctrine</text>
   </g>
   <g text-anchor="end">
-    <text class="note" x="868" y="54">/api/city/</text>
-    <text class="note" x="868" y="126">/api/event/</text>
-    <text class="note" x="868" y="206">/api/busway/</text>
-    <text class="note" x="868" y="278">/api/jobs/</text>
+    <text class="note" x="868" y="45">/api/city/</text>
+    <text class="note" x="868" y="117">/api/event/</text>
+    <text class="note" x="868" y="197">/api/busway/</text>
+    <text class="note" x="868" y="269">/api/jobs/</text>
   </g>
   <g class="selection" style="--start:-1.5s">
     <path pathLength="100" d="M60 160H308Q320 160 332 148L420 60Q432 48 444 48H492"/>
     <circle cx="492" cy="48" r="10"/>
-    <text x="516" y="56">FixMyCity</text>
+    <text x="520" y="46">FixMyCity</text>
   </g>
   <g class="selection" style="--start:-10.5s">
     <path pathLength="100" d="M60 160H308Q320 160 332 148L348 132Q360 120 372 120H492"/>
     <circle cx="492" cy="120" r="10"/>
-    <text x="516" y="128">EventsHandler</text>
+    <text x="520" y="118">EventsHandler</text>
   </g>
   <g class="selection" style="--start:-4.5s">
     <path pathLength="100" d="M60 160H308Q320 160 332 172L420 260Q432 272 444 272H492"/>
     <circle cx="492" cy="272" r="10"/>
-    <text x="516" y="280">JobFinder</text>
+    <text x="520" y="270">JobFinder</text>
   </g>
   <g class="selection" style="--start:-7.5s">
     <path pathLength="100" d="M60 160H308Q320 160 332 172L348 188Q360 200 372 200H492"/>
     <circle cx="492" cy="200" r="10"/>
-    <text x="516" y="208">BusWay</text>
+    <text x="520" y="198">BusWay</text>
   </g>
   <g text-anchor="middle">
-    <circle cx="60" cy="160" r="9" fill="#202826"/>
+    <circle cx="60" cy="160" r="9" fill="#d5e2f6"/>
     <text class="station" x="60" y="132">Client</text>
     <text class="note" x="148" y="146">JWT</text>
-    <circle cx="256" cy="160" r="15" fill="#f8f6f0" stroke="#202826" stroke-width="5"/>
-    <circle cx="256" cy="160" r="6" fill="#202826"/>
+    <circle cx="256" cy="160" r="15" fill="#101d33" stroke="#d5e2f6" stroke-width="5"/>
+    <circle cx="256" cy="160" r="6" fill="#d5e2f6"/>
     <text class="station" x="256" y="120">AuthGateway</text>
     <text class="note" x="256" y="208">Spring Boot</text>
   </g>
