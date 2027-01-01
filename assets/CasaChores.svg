@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="160" viewBox="0 0 480 160" role="img" aria-labelledby="title desc" color="#eceff4">
+  <title id="title">CasaChores</title>
+  <desc id="desc">Find nearby home services and book a provider. Built with TypeScript / React / Node.js.</desc>
+  <style>
+    svg { --accent: #96d9ff; --panel: #1a202a; --edge: #4b5970; }
+    @media (prefers-reduced-motion: reduce) { .motion { display: none; } }
+  </style>
+  <rect x="1" y="1" width="478" height="158" rx="15" fill="#10141c" stroke="#334056" stroke-width="2"/>
+  <rect x="322" y="17" width="143" height="126" rx="10" fill="var(--panel)"/>
+  <g font-family="system-ui, 'Segoe UI', sans-serif">
+    <text x="21" y="30" fill="var(--accent)" font-size="10" font-weight="700" letter-spacing="1.5">FULL-STACK MARKETPLACE</text>
+    <text x="20" y="61" fill="currentColor" font-size="26" font-weight="700">CasaChores</text>
+    <text x="21" y="86" fill="#c0cadd" font-size="14">Find nearby home services</text>
+    <text x="21" y="105" fill="#c0cadd" font-size="14">and book a provider.</text>
+    <text x="21" y="135" fill="var(--accent)" font-size="12" font-weight="600">TypeScript / React / Node.js</text>
+  </g>
+  <g aria-hidden="true">
+    <rect x="343" y="45" width="107" height="70" rx="8" fill="none" stroke="var(--edge)" stroke-width="2"/>
+    <path d="M344 63h105M344 99h105m-78-53v68m43-68v68m-70-33h27m43 0h35" fill="none" stroke="var(--edge)" stroke-width="1.5"/>
+    <path d="M372 99h25V82h30" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" stroke-dasharray="3 4"/>
+    <path d="M397 84c-5-8-12-13-12-20a12 12 0 1 1 24 0c0 7-7 12-12 20Z" fill="var(--panel)" stroke="var(--accent)" stroke-width="2"/>
+    <circle cx="397" cy="64" r="4" fill="var(--accent)"/>
+    <circle class="motion" fill="var(--accent)" r="3">
+      <animateMotion dur="3.6s" repeatCount="indefinite" path="M372 99h25V82h30"/>
+    </circle>
+  </g>
+</svg>

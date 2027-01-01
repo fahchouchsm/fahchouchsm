@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="160" viewBox="0 0 480 160" role="img" aria-labelledby="title desc" color="#eceff4">
+  <title id="title">betterGit-core</title>
+  <desc id="desc">Modular Git engine and CLI with AI commit documentation. Built with Java 21 / JGit / Picocli.</desc>
+  <style>
+    svg { --accent: #79e9c2; --panel: #1a202a; --edge: #4b5970; }
+    @media (prefers-reduced-motion: reduce) { .motion { display: none; } }
+  </style>
+  <rect x="1" y="1" width="478" height="158" rx="15" fill="#10141c" stroke="#334056" stroke-width="2"/>
+  <rect x="322" y="17" width="143" height="126" rx="10" fill="var(--panel)"/>
+  <g font-family="system-ui, 'Segoe UI', sans-serif">
+    <text x="21" y="30" fill="var(--accent)" font-size="10" font-weight="700" letter-spacing="1.5">GIT ENGINE</text>
+    <text x="20" y="61" fill="currentColor" font-size="26" font-weight="700">betterGit-core</text>
+    <text x="21" y="86" fill="#c0cadd" font-size="14">Modular Git engine and CLI</text>
+    <text x="21" y="105" fill="#c0cadd" font-size="14">with AI commit documentation.</text>
+    <text x="21" y="135" fill="var(--accent)" font-size="12" font-weight="600">Java 21 / JGit / Picocli</text>
+  </g>
+  <g aria-hidden="true">
+    <g fill="none" stroke="var(--edge)" stroke-width="2">
+      <path d="M345 72h104M370 72c13 0 14 23 27 23s14-23 27-23"/>
+      <path d="M397 95h28" stroke-dasharray="3 4"/>
+    </g>
+    <g fill="var(--panel)" stroke="var(--accent)" stroke-width="2">
+      <circle cx="345" cy="72" r="4"/><circle cx="371" cy="72" r="4"/>
+      <circle cx="397" cy="95" r="4"/><circle cx="424" cy="72" r="4"/>
+      <circle cx="449" cy="72" r="4"/>
+    </g>
+    <circle class="motion" fill="var(--accent)" r="3">
+      <animateMotion dur="4s" repeatCount="indefinite" path="M345 72H370C383 72 384 95 397 95S411 72 424 72H449"/>
+    </circle>
+  </g>
+</svg>
